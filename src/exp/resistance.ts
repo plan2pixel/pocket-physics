@@ -4,7 +4,7 @@ import { C, rr, text, clamp, type Experiment } from "./types";
 const MATERIALS: Record<number, { name: string; rho: number; color: string }> = {
   0: { name: "Copper", rho: 1, color: "#e07a3f" },
   1: { name: "Iron", rho: 6, color: "#9aa3ad" },
-  2: { name: "Nichrome", rho: 60, color: "#b8b2d8" },
+  2: { name: "Nichrome", rho: 60, color: "#8f84d6" },
   3: { name: "Pencil lead", rho: 200, color: "#4b4b55" },
 };
 
@@ -61,9 +61,9 @@ export function resistance(): Experiment {
       // battery
       c.fillStyle = "#1b1b1b"; rr(c, 160, 258, 80, 24, 6); c.fill();
       c.fillStyle = C.orange; rr(c, 160, 258, 20, 24, 6); c.fill();
-      text(c, `${volts} V`, 210, 275, 12, C.chalk, "center");
+      text(c, `${volts} V`, 210, 275, 12, "#ffffff", "center");
       // test wire laid on a ruler
-      c.fillStyle = "#0f2c60"; rr(c, 60, 176, 300, 24, 4); c.fill();
+      c.fillStyle = "#ece8de"; rr(c, 60, 176, 300, 24, 4); c.fill();
       for (let k = 0; k <= 10; k++) { const x = 70 + k * 28; c.fillStyle = C.dim; c.fillRect(x, 192, 1, 8); if (k % 2 === 0) text(c, `${(k / 10).toFixed(1)}`, x, 214, 9, C.dim, "center"); }
       text(c, "m", 364, 214, 9, C.dim);
       c.strokeStyle = m.color; c.lineWidth = 2 + thick * 2.5; c.lineCap = "round";
@@ -84,7 +84,7 @@ export function resistance(): Experiment {
       c.fillStyle = `rgb(${190 + b * 45},${190 + b * 40},${130 + b * 60})`; c.beginPath(); c.arc(bx, by, 16, 0, 6.28); c.fill();
       c.strokeStyle = C.chalk; c.lineWidth = 2; c.stroke();
       // brightness meter
-      rr(c, 16, 18, 150, 14, 7); c.fillStyle = "rgba(255,255,255,0.12)"; c.fill();
+      rr(c, 16, 18, 150, 14, 7); c.fillStyle = "rgba(31,36,51,0.08)"; c.fill();
       c.fillStyle = "rgba(82,214,129,0.45)"; c.fillRect(16 + TARGET[0] / 1.4 * 150, 18, (TARGET[1] - TARGET[0]) / 1.4 * 150, 14);
       rr(c, 16, 18, Math.max(6, (b / 1.4) * 150), 14, 7); c.fillStyle = C.yellow; c.fill();
       text(c, `Brightness ${Math.round(b * 100)}%`, 16, 48, 12, C.yellow);

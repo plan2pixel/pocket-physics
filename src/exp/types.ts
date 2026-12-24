@@ -30,16 +30,16 @@ export interface Experiment {
 
 // ---------- Drawing helpers ----------
 export const C = {
-  bg: "#163a7a",
-  grid: "rgba(255,255,255,0.07)",
-  chalk: "#eaf2ff",
-  dim: "rgba(234,242,255,0.55)",
-  orange: "#ff8a1f",
-  yellow: "#ffd23f",
-  red: "#ff5a5f",
-  blue: "#4cc9f0",
-  green: "#52d681",
-  water: "rgba(76,201,240,0.45)",
+  bg: "#fbfaf7",
+  grid: "rgba(31,36,51,0.06)",
+  chalk: "#1f2433",
+  dim: "rgba(31,36,51,0.5)",
+  orange: "#f26b1d",
+  yellow: "#e8a800",
+  red: "#e5484d",
+  blue: "#1f8fd6",
+  green: "#2fb36b",
+  water: "rgba(31,143,214,0.28)",
 };
 
 export function rr(g: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
@@ -81,7 +81,7 @@ export function text(g: CanvasRenderingContext2D, s: string, x: number, y: numbe
 }
 
 export function ground(g: CanvasRenderingContext2D, y: number) {
-  g.fillStyle = "#0f2c60";
+  g.fillStyle = "#ece8de";
   g.fillRect(0, y, WW, WH - y);
   g.strokeStyle = C.chalk;
   g.lineWidth = 2;

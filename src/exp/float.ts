@@ -70,7 +70,7 @@ export function float(): Experiment {
     draw(c) {
       const L = LIQUIDS[liquid];
       // shelf
-      c.fillStyle = "#0f2c60"; c.fillRect(0, 92, 400, 6);
+      c.fillStyle = "#ece8de"; c.fillRect(0, 92, 400, 6);
       // tank
       c.fillStyle = L.color; c.fillRect(TANK.x, surface, TANK.w, TANK.y + TANK.h - surface);
       c.strokeStyle = C.chalk; c.lineWidth = 3;

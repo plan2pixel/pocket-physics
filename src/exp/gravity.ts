@@ -15,9 +15,9 @@ function drawThing(c: CanvasRenderingContext2D, name: string, x: number, y: numb
   c.translate(x, y);
   if (name === "feather") {
     c.rotate(-0.6);
-    c.fillStyle = "#f4f1ff";
-    c.beginPath(); c.moveTo(0, -16); c.quadraticCurveTo(10, -4, 2, 14); c.quadraticCurveTo(-9, -2, 0, -16); c.fill();
-    c.strokeStyle = "#9aa6c8"; c.lineWidth = 1.5;
+    c.fillStyle = "#d9ccff";
+    c.beginPath(); c.moveTo(0, -16); c.quadraticCurveTo(10, -4, 2, 14); c.quadraticCurveTo(-9, -2, 0, -16); c.fill(); c.strokeStyle = "#8c78e0"; c.lineWidth = 1; c.stroke();
+    c.strokeStyle = "#6a55c8"; c.lineWidth = 1.5;
     c.beginPath(); c.moveTo(0, -14); c.quadraticCurveTo(1, 2, 2, 18); c.stroke();
   } else {
     c.fillStyle = "#c98b4f"; c.fillRect(-3, -8, 6, 24);
@@ -112,8 +112,8 @@ export function gravity(): Experiment {
       }
       text(c, `⏱ ${time.toFixed(2)} s`, 392, 20, 14, C.chalk, "right");
       if (message) {
-        rr(c, 120, 120, 160, 34, 10); c.fillStyle = solvedFlag && message === "Together!" ? C.green : "rgba(15,44,96,0.9)"; c.fill();
-        text(c, message, 200, 142, 14, solvedFlag && message === "Together!" ? "#0b2a17" : C.chalk, "center");
+        rr(c, 120, 120, 160, 34, 10); c.fillStyle = solvedFlag && message === "Together!" ? C.green : "rgba(255,255,255,0.95)"; c.fill();
+        text(c, message, 200, 142, 14, solvedFlag && message === "Together!" ? "#ffffff" : C.chalk, "center");
       }
       text(c, "↓ gravity", 392, 40, 10, C.red, "right");
       text(c, "↑ air resistance", 392, 54, 10, C.blue, "right");

@@ -63,7 +63,7 @@ export function pressure(): Experiment {
       if (filled >= 1) solvedFlag = true;
     },
     draw(c) {
-      c.fillStyle = "#0f2c60"; c.fillRect(0, 290, 400, 30);
+      c.fillStyle = "#ece8de"; c.fillRect(0, 290, 400, 30);
       c.strokeStyle = C.chalk; c.lineWidth = 2; c.beginPath(); c.moveTo(0, 290); c.lineTo(400, 290); c.stroke();
       // stand
       c.fillStyle = "#2a5298"; c.fillRect(T.x + 14, T.bottom, 12, 110); c.fillRect(T.x + T.w - 26, T.bottom, 12, 110); c.fillRect(T.x + 6, T.bottom, T.w - 12, 8);
@@ -81,7 +81,7 @@ export function pressure(): Experiment {
       // holes + pressure bars
       for (let i = 0; i < 3; i++) {
         const y = holeY(i);
-        c.fillStyle = open[i] ? "#0d1b3a" : C.yellow;
+        c.fillStyle = open[i] ? "#ddd8cc" : C.yellow;
         c.beginPath(); c.arc(T.x + T.w, y, 7, 0, 6.28); c.fill();
         c.strokeStyle = C.chalk; c.lineWidth = 2; c.stroke();
         const p = depth(i) / 146;
@@ -93,7 +93,7 @@ export function pressure(): Experiment {
       c.fillStyle = "rgba(120,210,255,0.85)";
       for (const d of drops) c.fillRect(d.x - 1.5, d.y - 1.5, 3, 3);
       // bucket
-      c.fillStyle = "#e9eef7";
+      c.fillStyle = "#ffffff";
       c.beginPath(); c.moveTo(cupX - 24, 252); c.lineTo(cupX + 24, 252); c.lineTo(cupX + 18, 290); c.lineTo(cupX - 18, 290); c.closePath(); c.fill();
       c.fillStyle = "rgba(40,130,230,0.9)";
       const fh = 36 * filled;

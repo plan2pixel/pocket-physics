@@ -117,8 +117,8 @@ export function friction(): Experiment {
       text(c, `Speed ${v.toFixed(2)} m/s`, 392, 20, 13, C.chalk, "right");
       text(c, `Surface: ${surf.name}`, 392, 38, 12, surf.color, "right");
       if (result) {
-        rr(c, 70, 70, 260, 34, 10); c.fillStyle = solvedFlag && state === "stopped" && result.startsWith("Parked") ? C.green : "rgba(15,44,96,0.92)"; c.fill();
-        text(c, result, 200, 92, 12, result.startsWith("Parked") ? "#0b2a17" : C.chalk, "center");
+        rr(c, 70, 70, 260, 34, 10); c.fillStyle = solvedFlag && state === "stopped" && result.startsWith("Parked") ? C.green : "rgba(255,255,255,0.95)"; c.fill();
+        text(c, result, 200, 92, 12, result.startsWith("Parked") ? "#ffffff" : C.chalk, "center");
       }
     },
     down(x, y) { const p = pos(); if (state === "ready" && Math.hypot(x - p.x, y - p.y + 12) < 30) exp.press!("go"); },

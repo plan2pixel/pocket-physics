@@ -81,13 +81,13 @@ export function magnets(): Experiment {
       if (tested.size >= 6 && pushed) solvedFlag = true;
     },
     draw(c) {
-      c.fillStyle = "#0f2c60"; c.fillRect(0, 280, 400, 40);
+      c.fillStyle = "#ece8de"; c.fillRect(0, 280, 400, 40);
       c.strokeStyle = C.chalk; c.lineWidth = 2; c.beginPath(); c.moveTo(0, 280); c.lineTo(400, 280); c.stroke();
       // track for the other magnet
       c.strokeStyle = C.dim; c.setLineDash([4, 5]); c.beginPath(); c.moveTo(20, 172); c.lineTo(380, 172); c.stroke(); c.setLineDash([]);
       const drawMag = (x: number, y: number, flip: boolean, glow: boolean) => {
         const left = flip ? "N" : "S", right = flip ? "S" : "N";
-        if (glow) { c.fillStyle = "rgba(255,255,255,0.08)"; c.beginPath(); c.arc(x, y, 90, 0, 6.28); c.fill(); }
+        if (glow) { c.fillStyle = "rgba(232,168,0,0.12)"; c.beginPath(); c.arc(x, y, 90, 0, 6.28); c.fill(); }
         c.fillStyle = left === "N" ? C.red : C.blue; rr(c, x - 40, y - 12, 40, 24, 5); c.fill();
         c.fillStyle = right === "N" ? C.red : C.blue; rr(c, x, y - 12, 40, 24, 5); c.fill();
         text(c, left, x - 20, y + 5, 14, "#fff", "center", 900);

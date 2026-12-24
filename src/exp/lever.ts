@@ -77,7 +77,7 @@ export function lever(): Experiment {
         const p = posOf(w);
         const size = 18 + w.kg * 4;
         c.fillStyle = w.color; rr(c, p.x - size / 2, p.y - size + 4, size, size, 6); c.fill();
-        text(c, w.label, p.x, p.y - size / 2 + 8, 11, "#0d1b3a", "center", 900);
+        text(c, w.label, p.x, p.y - size / 2 + 8, 11, "#ddd8cc", "center", 900);
         if (w === right) { c.strokeStyle = C.chalk; c.lineWidth = 1.5; c.setLineDash([3, 3]); rr(c, p.x - size / 2 - 4, p.y - size, size + 8, size + 8, 8); c.stroke(); c.setLineDash([]); }
       }
       const lm = moment(left), rm = moment(right);
@@ -85,7 +85,7 @@ export function lever(): Experiment {
       text(c, `${right.kg} × ${right.slot} = ${rm}`, 384, 40, 14, C.blue, "right");
       text(c, lm === rm ? "= balanced =" : lm > rm ? "◀ left wins" : "right wins ▶", 200, 70, 15, lm === rm ? C.green : C.chalk, "center", 900);
       text(c, `Puzzle ${(level % puzzles.length) + 1} of ${puzzles.length}`, 200, 20, 12, C.dim, "center");
-      if (held > 1.2) { rr(c, 130, 90, 140, 30, 10); c.fillStyle = C.green; c.fill(); text(c, level >= puzzles.length - 1 ? "All balanced!" : "Balanced! Next one…", 200, 110, 13, "#0b2a17", "center"); }
+      if (held > 1.2) { rr(c, 130, 90, 140, 30, 10); c.fillStyle = C.green; c.fill(); text(c, level >= puzzles.length - 1 ? "All balanced!" : "Balanced! Next one…", 200, 110, 13, "#ffffff", "center"); }
     },
     down(x, y) { const p = posOf(right); if (Math.hypot(x - p.x, y - p.y + 12) < 34) drag = right; },
     move(x) {
